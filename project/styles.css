@@ -1,0 +1,19 @@
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .auth-buttons {
+        position: relative;
+        top: auto;
+        right: auto;
+        justify-content: center;
+        margin-bottom: 2rem;
+    }
+    
+    .auth-btn {
+        padding: 0.625rem 1.25rem;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 768px) {
